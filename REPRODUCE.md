@@ -2,7 +2,7 @@
 
 Paper: [arXiv:2611.28125](https://arxiv.org/abs/2611.28125).
 
-Code revision: tag `v2.0-revision`.
+Code revision: tag `v2.0`.
 
 ## 1. Software
 
