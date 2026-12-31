@@ -1,0 +1,6 @@
+# DFT steps only (Linux or WSL)
+-r requirements.txt
+pyscf==2.14.0
+pyscf-dispersion==1.7.0
+h5py==3.16.0
+geometric==1.1.1      # reference geometry of LiCO2 (vpt_ff/ff.py)
